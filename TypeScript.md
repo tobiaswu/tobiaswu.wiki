@@ -1,0 +1,1 @@
+All JavaScript is TypeScript, but not all TypeScript is JavaScript.
